@@ -1,0 +1,7 @@
+Parameter,Value,Unit
+Crank radius,30,mm
+Connecting rod length,120,mm
+Crank speed,300,rpm
+Stroke length,60,mm
+Maximum slider velocity,0.972,m/s
+Maximum slider acceleration,36.97,m/s^2

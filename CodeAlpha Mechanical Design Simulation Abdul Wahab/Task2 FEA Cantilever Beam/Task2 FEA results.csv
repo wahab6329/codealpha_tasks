@@ -1,0 +1,4 @@
+Load (N),Maximum tip deformation (mm),Maximum von-Mises/bending stress (MPa),Minimum factor of safety
+250,1,75,4.67
+500,2,150,2.33
+750,3,225,1.56
